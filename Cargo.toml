@@ -1,14 +1,13 @@
 [package]
 name = "fps-boost"
-version = "0.2.0"
+version = "0.3.1"
 edition = "2021"
 
 [lib]
 crate-type = ["cdylib"]
 
 [dependencies]
-# Ajusta la ruta o versión de mod_api según la carpeta/SDK de tu instalación de Horizon
-mod_api = { path = "../mod_api" }
+mod_api = { package = "horizon-mod-api", path = ".horizon/sdk/api/crates/horizon-mod-api" }
 
 [profile.release]
 opt-level = 3
