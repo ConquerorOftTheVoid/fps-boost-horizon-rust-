@@ -1,0 +1,18 @@
+[package]
+name = "fps-boost"
+version = "0.2.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# Ajusta la ruta o versión de mod_api según la carpeta/SDK de tu instalación de Horizon
+mod_api = { path = "../mod_api" }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
