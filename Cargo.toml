@@ -1,13 +1,13 @@
 [package]
 name = "fps-boost"
-version = "0.3.2"
+version = "0.3.3"
 edition = "2021"
 
 [lib]
 crate-type = ["cdylib"]
 
 [dependencies]
-mod_api = { package = "horizon-mod-api", path = ".horizon/sdk/api/crates/horizon-mod-api" }
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
 
 [profile.release]
 opt-level = 3

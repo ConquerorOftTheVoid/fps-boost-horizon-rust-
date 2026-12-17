@@ -1,6 +1,6 @@
 id = "fps_boost"
 name = "FPS Boost"
-version = "0.3.2"
+version = "0.3.3"
 description = "Limita la cantidad máxima de criaturas renderizadas por frame con cero contención innecesaria."
 authors = ["ConquerorOftTheVoid"]
 api = "0.2"
