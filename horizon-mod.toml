@@ -1,11 +1,10 @@
 id = "fps_boost"
 name = "FPS Boost"
-version = "0.3.5"
-description = "Limita la cantidad máxima de criaturas renderizadas por frame con cero contención innecesaria."
+version = "0.3.6"
+description = "Delega en Horizon el culling de cámara del mundo y evita descartar criaturas visibles por un límite fijo."
 authors = ["ConquerorOftTheVoid"]
 api = "0.2"
 side = "both"
-capabilities = ["registries"]
 
 [native]
 game = "26.4.1"
