@@ -35,7 +35,7 @@ impl FpsBoost {
         }
 
         self.dibujadas
-            .fetch_update(Ordering::Relaxed, Ordering::Relaxed, |actual| {
+            .try_update(Ordering::Relaxed, Ordering::Relaxed, |actual| {
                 if actual < MAX_CRIATURAS {
                     actual.checked_add(1)
                 } else {
@@ -65,7 +65,7 @@ impl FpsBoost {
 #[mod_api::horizon_mod]
 impl Hooks for FpsBoost {
     #[inline(always)]
-    fn render_frame_pre(&self, _host: &dyn ClientHost, _event: &mut RenderFramePreEvent<'_>) {
+    fn render_frame_pre(&self, _host: &mut dyn ClientHost, _event: &mut RenderFramePreEvent) {
         self.reiniciar_contador();
     }
 
